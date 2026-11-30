@@ -12,22 +12,22 @@
   "implementation_sha256_at_start": "6fa27c35b6f348f6d5ba996407aa3f6fdc4b308d73963728ec4adc45cf77f532",
   "input": ".perf/fixture_720p.mp4",
   "out": ".perf/out.mp4",
-  "output_size_bytes": 12536642,
+  "output_size_bytes": 12473159,
   "per_phase_sec": {
     "concat": 0.19,
-    "main_audio": 1.12,
-    "segment": 23.03,
-    "validation": 0.45
+    "main_audio": 1.92,
+    "segment": 49.57,
+    "validation": 0.46
   },
   "platform": "Linux-x86_64",
   "py_version": "3.12.16",
   "rss_method": "psutil_process_tree_sum_100ms",
-  "rss_peak_kb": 402500,
+  "rss_peak_kb": 402348,
   "schema_version": 1,
   "segments_seen": 1,
   "size_bytes": 9455882,
-  "size_ratio": 1.325804,
+  "size_ratio": 1.31909,
   "video_uniquifier_version": "2.2.0",
-  "wall_sec": 29.16,
+  "wall_sec": 57.14,
   "workers": 2
 }
